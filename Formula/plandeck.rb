@@ -1,8 +1,8 @@
 class Plandeck < Formula
   desc "Board and dependency graph of a project from docs/roadmap.toml"
   homepage "https://github.com/Lorenzo-Se/plandeck"
-  url "https://github.com/Lorenzo-Se/plandeck/releases/download/v0.1.0/plandeck-v0.1.0-darwin-arm64.tar.gz"
-  sha256 "09c5c6ae387432ae6b5e6eb8599653476255abe1c2b452633ea2b3870a378d20"
+  url "https://github.com/Lorenzo-Se/plandeck/releases/download/v0.1.1/plandeck-v0.1.1-darwin-arm64.tar.gz"
+  sha256 "be1aab03ce5fcb61507d029e78d2b972450d5cc1edb0c76bb968e91d1b3afa99"
   license "MIT"
 
   depends_on arch: :arm64
